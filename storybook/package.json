@@ -59,7 +59,7 @@
     "styled-components": "^6.1.8",
     "typescript": "^5.3.3",
     "vite": "^6.0.2",
-    "vite-tsconfig-paths": "^5.0.1"
+    "vite-tsconfig-paths": "^6.1.1"
   },
   "devDependencies": {
     "@ag-grid-community/client-side-row-model": "32.3.3",
